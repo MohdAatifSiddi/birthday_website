@@ -1,4 +1,7 @@
-
+@font-face {
+    font-family: "SpaceX";
+    src: url("SpaceX.ttf")
+}
 body {
     text-align: center;
     font-family: "Happy Monkey", cursive;
